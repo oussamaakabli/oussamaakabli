@@ -14,7 +14,6 @@ I'm a Full-Stack Development student, exploring AI & ML
 />
 <p align="center">
   <a href="https://onecompiler.com/@45anm3xdb" target="_blank">
-    <img src="https://img.shields.io/badge/OneCompiler-My%20Profile-0078D7?style=for-the-badge&logo=onecompiler&logoColor=white" alt="OneCompiler Profile"/>
   </a>
 </p>
 
